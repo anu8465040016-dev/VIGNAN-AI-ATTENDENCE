@@ -1,0 +1,10 @@
+python-dotenv
+twilio
+fastapi
+uvicorn[standard]
+psycopg2-binary
+sqlalchemy
+opencv-python
+numpy
+python-multipart
+gunicorn
